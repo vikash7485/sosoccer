@@ -64,7 +64,7 @@
     @apply border border-accent/70 text-accent hover:bg-accent hover:text-pitch-950;
   }
   .btn-whatsapp {
-    @apply bg-whatsapp text-white shadow-lg shadow-whatsapp/20 hover:bg-whatsapp-600;
+    @apply bg-whatsapp text-[#06301a] shadow-lg shadow-whatsapp/20 hover:bg-whatsapp-600;
   }
   .card {
     @apply rounded-3xl border border-line bg-pitch-800 shadow-xl shadow-accent/10 backdrop-blur-sm;
@@ -319,7 +319,7 @@ footer.bg-pitch-950 {
   --color-pitch-950: #ffffff; --color-pitch-900: #fff6dc; --color-pitch-800: #ffffff;
   --color-pitch-700: #fff1c7; --color-pitch-600: #ffe9a8; --color-pitch-500: #ffc94d;
   --color-ink: #2a1a00; --color-line: #f6dfa0; --color-muted: #5b4a2e;
-  --color-accent: #e8590c; --color-accent-600: #ff9f1c;
+  --color-accent: #c2410c; --color-accent-600: #f97316;
 }
 
 /* Light section backgrounds */

@@ -44,7 +44,7 @@ function PlayerCard({ p, i }) {
 
           {/* body */}
           <div className="relative flex flex-1 flex-col p-6 pt-2">
-            <p className="text-xs font-semibold uppercase tracking-[0.16em] text-[#e8590c]">{f(p, 'role')}</p>
+            <p className="text-xs font-semibold uppercase tracking-[0.16em] text-[#c2410c]">{f(p, 'role')}</p>
             <h3 className="mt-1 font-display text-3xl font-extrabold uppercase leading-none">{f(p, 'name')}</h3>
             <p className="mt-3 inline-flex self-start rounded-lg border border-[#ffc61a] bg-[#fff6d6] px-3 py-1.5 font-display text-lg font-bold uppercase text-[#b45309]">
               {f(p, 'stat')}
